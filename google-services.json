@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "703837253148",
+    "project_id": "waitinger-f5716",
+    "storage_bucket": "waitinger-f5716.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703837253148:android:d48ef872d96598287479d9",
+        "android_client_info": {
+          "package_name": "com.waitinger.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6FN_YUXyZpEatO5BUPSfq68JYXPuQOCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703837253148:android:6f0a455fc34f831d7479d9",
+        "android_client_info": {
+          "package_name": "com.waitinger.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6FN_YUXyZpEatO5BUPSfq68JYXPuQOCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
